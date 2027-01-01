@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T17:15:50.977608Z",
+  "updated_at": "2027-01-01T18:45:56.781482Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -532,6 +532,16 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-01T17:15:50.955779Z"
+    },
+    {
+      "key": "e7e96d56f878bbefab088f1b",
+      "url": "https://www.spreaker.com/episode/episode-908-fantasy-baseball-pitching-primer--77330675",
+      "fingerprint": "2d5090dfa1781cd0",
+      "title_norm": "episode 908 - fantasy baseball pitching primer",
+      "channel": "media",
+      "source_id": "pod_in_this_league",
+      "tier": 2,
+      "seen_at": "2027-01-01T18:45:56.770473Z"
     }
   ],
   "known_sources": [
