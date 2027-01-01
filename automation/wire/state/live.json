@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T05:00:47.758269Z",
+  "updated_at": "2027-01-01T05:15:56.484429Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -472,6 +472,16 @@
       "source_id": "pod_prospects_live",
       "tier": 2,
       "seen_at": "2027-01-01T05:00:47.758267Z"
+    },
+    {
+      "key": "f53c789588644cfa7102474a",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-january-1",
+      "fingerprint": "d94ebf5d21cce448",
+      "title_norm": "best baseball players born on new year's",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-01T05:15:56.457025Z"
     }
   ],
   "known_sources": [
