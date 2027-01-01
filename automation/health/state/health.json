@@ -9,8 +9,20 @@
     "failed:draft-center": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53096290410",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53102464694",
       "workflow": "PSBL Draft Center"
+    },
+    "failed:pick-trades": {
+      "detail": "Open the workflow run and review the failed step/log output.",
+      "summary": "Latest completed live run ended with failure",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53102471222",
+      "workflow": "PSBL Pick Trades"
+    },
+    "failed:trade-desk": {
+      "detail": "Open the workflow run and review the failed step/log output.",
+      "summary": "Latest completed live run ended with failure",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53100889038",
+      "workflow": "PSBL Trade Desk"
     }
   }
 }
