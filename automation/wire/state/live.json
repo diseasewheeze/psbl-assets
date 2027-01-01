@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T19:16:01.497437Z",
+  "updated_at": "2027-01-01T19:30:59.158024Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -552,6 +552,16 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-01T19:16:01.481432Z"
+    },
+    {
+      "key": "14016d2f626088237b566b2a",
+      "url": "https://www.prospectslive.com/2028-mlb-draft-top-ncaa-prospects",
+      "fingerprint": "1bd0b80be2b55f0d",
+      "title_norm": "2028 mlb draft: top ncaa prospects",
+      "channel": "prospect-wire",
+      "source_id": "prospects_live",
+      "tier": 2,
+      "seen_at": "2027-01-01T19:30:59.154653Z"
     }
   ],
   "known_sources": [
