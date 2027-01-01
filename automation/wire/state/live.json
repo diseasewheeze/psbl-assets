@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T18:45:56.781482Z",
+  "updated_at": "2027-01-01T19:16:01.497437Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -542,6 +542,16 @@
       "source_id": "pod_in_this_league",
       "tier": 2,
       "seen_at": "2027-01-01T18:45:56.770473Z"
+    },
+    {
+      "key": "086be7d8e97b37e6c4d74f98",
+      "url": "https://www.mlbtraderumors.com/2027/01/cpbls-uni-president-lions-sign-carl-edwards-jr.html",
+      "fingerprint": "fe9121304e4f0df6",
+      "title_norm": "cpbl's uni-president lions sign carl edwards jr.",
+      "channel": "mlb-transactions",
+      "source_id": "mlb_trade_rumors",
+      "tier": 1,
+      "seen_at": "2027-01-01T19:16:01.481432Z"
     }
   ],
   "known_sources": [
