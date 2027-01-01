@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T08:01:14.026935Z",
+  "updated_at": "2027-01-01T12:01:01.140272Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -502,6 +502,16 @@
       "source_id": "pod_fantasy_baseball_today",
       "tier": 2,
       "seen_at": "2027-01-01T08:01:14.012301Z"
+    },
+    {
+      "key": "9e178caa6b83c2a7da0aa5ad",
+      "url": "https://www.prospectslive.com/san-francisco-giants-2027-top-30-prospects",
+      "fingerprint": "b304f7e203c2239a",
+      "title_norm": "san francisco giants 2027 top 30 prospects",
+      "channel": "prospect-wire",
+      "source_id": "prospects_live",
+      "tier": 2,
+      "seen_at": "2027-01-01T12:01:01.137588Z"
     }
   ],
   "known_sources": [
