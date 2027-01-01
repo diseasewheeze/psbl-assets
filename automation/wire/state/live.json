@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T19:30:59.158024Z",
+  "updated_at": "2027-01-01T22:00:46.607856Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -562,6 +562,16 @@
       "source_id": "prospects_live",
       "tier": 2,
       "seen_at": "2027-01-01T19:30:59.154653Z"
+    },
+    {
+      "key": "b4b90b8b0ebe5f45c645659d",
+      "url": "https://www.mlbtraderumors.com/2027/01/introducing-mlbtrs-2027-mock-expansion-draft.html",
+      "fingerprint": "f44481dadbcba9a5",
+      "title_norm": "introducing mlbtr's 2027 mock expansion draft",
+      "channel": "mlb-news",
+      "source_id": "mlb_trade_rumors",
+      "tier": 1,
+      "seen_at": "2027-01-01T22:00:46.594854Z"
     }
   ],
   "known_sources": [
