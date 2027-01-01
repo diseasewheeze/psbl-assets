@@ -5,6 +5,12 @@
       "summary": "Latest completed live run ended with failure",
       "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/52952511097",
       "workflow": "PSBL League Archive"
+    },
+    "failed:draft-center": {
+      "detail": "Open the workflow run and review the failed step/log output.",
+      "summary": "Latest completed live run ended with failure",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53096290410",
+      "workflow": "PSBL Draft Center"
     }
   }
 }
