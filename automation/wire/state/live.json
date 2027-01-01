@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T12:01:01.140272Z",
+  "updated_at": "2027-01-01T16:01:01.552214Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -512,6 +512,16 @@
       "source_id": "prospects_live",
       "tier": 2,
       "seen_at": "2027-01-01T12:01:01.137588Z"
+    },
+    {
+      "key": "af6409e49e35bd3adbf84848",
+      "url": "https://www.prospectslive.com/this-week-at-prospects-live-dec-25-jan-1",
+      "fingerprint": "52f0c3eb37dd3cd1",
+      "title_norm": "this week at prospects live: dec 25-jan 1",
+      "channel": "prospect-wire",
+      "source_id": "prospects_live",
+      "tier": 2,
+      "seen_at": "2027-01-01T16:01:01.549260Z"
     }
   ],
   "known_sources": [
