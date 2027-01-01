@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T05:15:56.484429Z",
+  "updated_at": "2027-01-01T06:01:01.031334Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -482,6 +482,16 @@
       "source_id": "mlb_news",
       "tier": 0,
       "seen_at": "2027-01-01T05:15:56.457025Z"
+    },
+    {
+      "key": "37015b5d168a8089522fc624",
+      "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "fingerprint": "88949647b1f6f098",
+      "title_norm": "australian baseball league now available on mlb.tv",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-01T06:01:01.000958Z"
     }
   ],
   "known_sources": [
