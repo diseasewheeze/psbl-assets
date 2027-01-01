@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T22:00:46.607856Z",
+  "updated_at": "2027-01-01T23:30:48.162194Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -572,6 +572,16 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-01T22:00:46.594854Z"
+    },
+    {
+      "key": "97888a6ab1516e7abfb5a604",
+      "url": "https://www.mlbtraderumors.com/2027/01/orioles-hire-jeremy-accardo-as-director-of-pitching-operations.html",
+      "fingerprint": "87c60b3dcd76e7e1",
+      "title_norm": "orioles hire jeremy accardo as director of pitching operations",
+      "channel": "mlb-news",
+      "source_id": "mlb_trade_rumors",
+      "tier": 1,
+      "seen_at": "2027-01-01T23:30:48.147640Z"
     }
   ],
   "known_sources": [
