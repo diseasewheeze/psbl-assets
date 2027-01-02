@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-01T23:30:48.162194Z",
+  "updated_at": "2027-01-02T01:00:58.771945Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -582,6 +582,16 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-01T23:30:48.147640Z"
+    },
+    {
+      "key": "5258e614755aa1dc9d480784",
+      "url": "https://www.mlbtraderumors.com/2027/01/amir-garrett-announces-retirement.html",
+      "fingerprint": "e5fb8557f7aef13d",
+      "title_norm": "amir garrett announces retirement",
+      "channel": "mlb-news",
+      "source_id": "mlb_trade_rumors",
+      "tier": 1,
+      "seen_at": "2027-01-02T01:00:58.746356Z"
     }
   ],
   "known_sources": [
