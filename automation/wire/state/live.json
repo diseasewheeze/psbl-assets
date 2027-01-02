@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T01:00:58.771945Z",
+  "updated_at": "2027-01-02T03:01:06.336335Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -592,6 +592,26 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-02T01:00:58.746356Z"
+    },
+    {
+      "key": "9e2b200809891091f5793de9",
+      "url": "https://www.mlb.com/news/fun-highlights-of-2027-baseball-hall-of-fame-candidates",
+      "fingerprint": "f87f613362b82837",
+      "title_norm": "1 fun (or weird) highlight for each 2027 first-time hof candidate",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-02T03:01:06.057911Z"
+    },
+    {
+      "key": "1348bd071ef869cb87e6fc30",
+      "url": "https://www.mlbtraderumors.com/2027/01/jameson-taillon-discusses-free-agency-tough-2026-season.html",
+      "fingerprint": "c2da09f484311640",
+      "title_norm": "jameson taillon discusses free agency, tough 2026 season",
+      "channel": "mlb-news",
+      "source_id": "mlb_trade_rumors",
+      "tier": 1,
+      "seen_at": "2027-01-02T03:01:06.313609Z"
     }
   ],
   "known_sources": [
