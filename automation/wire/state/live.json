@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T16:30:54.840330Z",
+  "updated_at": "2027-01-02T17:00:59.240660Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -702,6 +702,16 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-02T16:30:54.810642Z"
+    },
+    {
+      "key": "ad513f0512d14e92be9e14c8",
+      "url": "https://www.prospectslive.com/impact-freshmen-for-2027",
+      "fingerprint": "5bfaa0c7c8b63145",
+      "title_norm": "impact freshmen for 2027",
+      "channel": "prospect-wire",
+      "source_id": "prospects_live",
+      "tier": 2,
+      "seen_at": "2027-01-02T17:00:59.237354Z"
     }
   ],
   "known_sources": [
