@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T03:45:56.886878Z",
+  "updated_at": "2027-01-02T04:16:15.205869Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -622,6 +622,66 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-02T03:45:56.864253Z"
+    },
+    {
+      "key": "291c3e85d02c58db8745f6ea",
+      "url": "https://www.mlb.com/news/factory-for-creative-ballpark-foods",
+      "fingerprint": "416b5ce62a26dfdf",
+      "title_norm": "inside the factory where the most imaginative ballpark foods come to life",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-02T04:16:14.399572Z"
+    },
+    {
+      "key": "966285ef783801c9ab6aa46f",
+      "url": "https://www.mlb.com/news/coors-field-had-dinosaur-bones-underneath-it",
+      "fingerprint": "f4444aeac063471c",
+      "title_norm": "coors field or ... jurassic park? how we know dinosaurs roamed where the park now sits",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-02T04:16:14.626101Z"
+    },
+    {
+      "key": "609158e7ccd03f849586f8f0",
+      "url": "https://www.mlb.com/news/the-pitcher-traded-for-60-cases-of-beer",
+      "fingerprint": "41f01396158ffd15",
+      "title_norm": "a pitcher was traded for 60 cases of beer, and then quit",
+      "channel": "mlb-transactions",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-02T04:16:14.626813Z"
+    },
+    {
+      "key": "ee6dc4f7fd743a0c8b3cf8d4",
+      "url": "https://www.mlb.com/news/strangest-trades-in-mlb-history",
+      "fingerprint": "37f9c288e8500bc7",
+      "title_norm": "the 10 strangest trades in mlb history",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-02T04:16:14.848154Z"
+    },
+    {
+      "key": "3529a84872c3c55aa1ef2c01",
+      "url": "https://www.mlb.com/news/edgar-martinez-s-top-10-moments",
+      "fingerprint": "97b25df8f65773c7",
+      "title_norm": "edgar's career filled with singular moments",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-02T04:16:14.849988Z"
+    },
+    {
+      "key": "ee694b6f62f084bdad6d7a2f",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-january-2",
+      "fingerprint": "1a1f5bcb2fe7e640",
+      "title_norm": "the best baseball players born on jan. 2",
+      "channel": "mlb-news",
+      "source_id": "mlb_news",
+      "tier": 0,
+      "seen_at": "2027-01-02T04:16:14.851744Z"
     }
   ],
   "known_sources": [
