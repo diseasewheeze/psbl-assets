@@ -3,25 +3,31 @@
     "failed:archive": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/52952511097",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53129029472",
       "workflow": "PSBL League Archive"
     },
     "failed:draft-center": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53102464694",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53280213531",
       "workflow": "PSBL Draft Center"
+    },
+    "failed:minor-eligibility": {
+      "detail": "Open the workflow run and review the failed step/log output.",
+      "summary": "Latest completed live run ended with failure",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53138692345",
+      "workflow": "PSBL Minor Eligibility"
     },
     "failed:pick-trades": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53102471222",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53280220203",
       "workflow": "PSBL Pick Trades"
     },
     "failed:trade-desk": {
       "detail": "Open the workflow run and review the failed step/log output.",
       "summary": "Latest completed live run ended with failure",
-      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53100889038",
+      "url": "https://github.com/diseasewheeze/psbl-assets/actions/runs/53278678204",
       "workflow": "PSBL Trade Desk"
     }
   }
