@@ -1,7 +1,7 @@
 {
   "version": 1,
   "initialized": true,
-  "updated_at": "2027-01-02T14:30:47.683213Z",
+  "updated_at": "2027-01-02T16:30:54.840330Z",
   "seen": [
     {
       "key": "b71b070fecabcd02c560cebe",
@@ -692,6 +692,16 @@
       "source_id": "mlb_trade_rumors",
       "tier": 1,
       "seen_at": "2027-01-02T14:30:47.667027Z"
+    },
+    {
+      "key": "4b02d0518b129e45a357b29d",
+      "url": "https://www.mlbtraderumors.com/2027/01/kbo-leagues-lg-twins-re-sign-anders-tolhurst.html",
+      "fingerprint": "8f9550089a67fa24",
+      "title_norm": "kbo league's lg twins re-sign anders tolhurst",
+      "channel": "mlb-transactions",
+      "source_id": "mlb_trade_rumors",
+      "tier": 1,
+      "seen_at": "2027-01-02T16:30:54.810642Z"
     }
   ],
   "known_sources": [
